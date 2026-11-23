@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-16T12:43:12.122Z",
+  "generatedAt": "2026-11-23T14:35:35.276Z",
   "status": "ok",
   "sources": [
     {
@@ -11,8 +11,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:10.109Z",
-      "durationMs": 1631
+      "checkedAt": "2026-11-23T14:35:31.756Z",
+      "durationMs": 712
     },
     {
       "id": "cadastre",
@@ -23,8 +23,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:09.341Z",
-      "durationMs": 795
+      "checkedAt": "2026-11-23T14:35:32.307Z",
+      "durationMs": 1224
     },
     {
       "id": "gpu",
@@ -35,8 +35,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:09.342Z",
-      "durationMs": 795
+      "checkedAt": "2026-11-23T14:35:32.601Z",
+      "durationMs": 1516
     },
     {
       "id": "sup",
@@ -47,8 +47,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:09.502Z",
-      "durationMs": 954
+      "checkedAt": "2026-11-23T14:35:33.537Z",
+      "durationMs": 2451
     },
     {
       "id": "risques",
@@ -59,8 +59,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:09.440Z",
-      "durationMs": 891
+      "checkedAt": "2026-11-23T14:35:32.349Z",
+      "durationMs": 1263
     },
     {
       "id": "services",
@@ -71,8 +71,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:10.872Z",
-      "durationMs": 2322
+      "checkedAt": "2026-11-23T14:35:32.224Z",
+      "durationMs": 1136
     },
     {
       "id": "isochrones",
@@ -83,8 +83,8 @@
       "critical": true,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:09.822Z",
-      "durationMs": 1272
+      "checkedAt": "2026-11-23T14:35:33.049Z",
+      "durationMs": 1960
     },
     {
       "id": "ddt95-open-data",
@@ -95,8 +95,8 @@
       "critical": false,
       "status": "ok",
       "httpStatus": 200,
-      "checkedAt": "2026-11-16T12:43:10.142Z",
-      "durationMs": 1591
+      "checkedAt": "2026-11-23T14:35:32.905Z",
+      "durationMs": 1815
     }
   ]
 }
